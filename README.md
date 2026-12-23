@@ -1,19 +1,58 @@
-# This dashboard was built with Streamlit.
+# Bike Sales Dashboard
 
-![Bike Sales](Bike_Sales.png)
+An interactive dashboard that lets a store manager explore 100,000 bike sales without writing a query. Pick a store, a year and a customer group, and every number and chart updates.
 
-## **Introduction and Goal**
-
-This interactive dashboard examines 100,000 bike sales transactions to create an interactive dashboard. By analyzing customer demographics, sales year, and regional performance, it aims to reveal key sales trends and top-performing categories. The resulting insights can support strategic decision-making for stakeholders in the bike store chain.
-
-## **Process and Tools**
-
-This project leverages key tools like Pandas for data processing, Streamlit for creating an interactive dashboard, and Plotly for dynamic data visualizations. This project highlights my proficiency in data analysis, interactive web development, and advanced visualization techniques, demonstrating my ability to deliver professional, data-driven solutions.
-
-## **Interactive Dashboard**
+**Stack:** Python · Streamlit · Pandas · Plotly
 
 ![Dashboard](demo.png)
 
-## **View More Projects**
+[Watch the demo video](Demo.mp4)
 
-If you want to view this project and others in a more colorful and interactive way, please visit my [Data Portfolio](https://evening-colt-8b1.notion.site/f595dd3847084e6bbee23433c7118572?v=24103cd1dfd04f51951c0602ad5aadd5).
+## What it answers
+
+- How much did this store sell, and what was the average sale?
+- Which bike models bring in the most revenue, and which sell the most units? These are not always the same.
+- Which months are strongest?
+- Who is the top salesperson for this selection?
+
+You can filter by one store or several, and by year, customer gender and age range. The filtered records appear in a table at the bottom.
+
+## The data
+
+| | |
+| --- | --- |
+| Sales records | 100,000 |
+| Period | January 2020 to September 2024 |
+| Stores | 7 US cities |
+| Bike models | 7 |
+| Total sales value | $778.4 million |
+
+2024 is a partial year, so compare its total with earlier years carefully. Sales are spread almost evenly across stores and models, which suggests that the data was generated for practice.
+
+## How it is built
+
+- **One module per part of the page.** Data loading, filters, headline numbers and each chart group have their own file, so a chart can change without touching the rest.
+- **The data loads once.** Streamlit caches the joined sales and salesperson files, so changing a filter does not read the CSVs again.
+- **One filtered dataset feeds everything.** The headline numbers, charts and table always agree with each other.
+
+## Run it
+
+```bash
+git clone https://github.com/Liao993/Bike_Sales_Dashboard_Streamlit.git
+cd Bike_Sales_Dashboard_Streamlit
+pip install streamlit pandas plotly
+streamlit run main.py
+```
+
+## Next improvements
+
+- Show a message when the filters match no sales. The page currently stops with an error.
+- Compare a year with the one before it.
+
+## Credit
+
+The data is the [Bike Sales dataset](https://www.kaggle.com/datasets/jayavarman/bike-sales-data-of-100k) on Kaggle.
+
+---
+
+Built by **Henry Liao**, data and analytics engineer. More projects on my [GitHub profile](https://github.com/Liao993), and I write about data and AI engineering on [Medium](https://medium.com/@lhungen).
