@@ -19,6 +19,8 @@ You can filter by one store or several, and by year, customer gender and age ran
 
 ## The data
 
+The records come from the public [Bike Sales dataset](https://www.kaggle.com/datasets/jayavarman/bike-sales-data-of-100k).
+
 | | |
 | --- | --- |
 | Sales records | 100,000 |
@@ -33,6 +35,7 @@ You can filter by one store or several, and by year, customer gender and age ran
 
 - **One module per part of the page.** Data loading, filters, headline numbers and each chart group have their own file, so a chart can change without touching the rest.
 - **The data loads once.** Streamlit caches the joined sales and salesperson files, so changing a filter does not read the CSVs again.
+- **Empty selections are handled.** If no sales match the filters, the page says so and suggests what to change.
 - **One filtered dataset feeds everything.** The headline numbers, charts and table always agree with each other.
 
 ## Run it
@@ -40,18 +43,13 @@ You can filter by one store or several, and by year, customer gender and age ran
 ```bash
 git clone https://github.com/Liao993/Bike_Sales_Dashboard_Streamlit.git
 cd Bike_Sales_Dashboard_Streamlit
-pip install streamlit pandas plotly
+pip install -r requirements.txt
 streamlit run main.py
 ```
 
-## Next improvements
+## Next improvement
 
-- Show a message when the filters match no sales. The page currently stops with an error.
 - Compare a year with the one before it.
-
-## Credit
-
-The data is the [Bike Sales dataset](https://www.kaggle.com/datasets/jayavarman/bike-sales-data-of-100k) on Kaggle.
 
 ---
 

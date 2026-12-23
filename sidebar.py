@@ -6,7 +6,7 @@ import streamlit as st # type: ignore
 def sidebar(df):
     st.sidebar.header("Please Filter Here:")
 
-    multi = st.sidebar.checkbox("View Mutiple Store Location?")
+    multi = st.sidebar.checkbox("View Multiple Store Locations?")
     multi_location = []
     location = None
     if multi:
