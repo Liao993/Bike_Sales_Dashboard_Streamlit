@@ -4,9 +4,9 @@ An interactive dashboard that lets a store manager explore 100,000 bike sales wi
 
 **Stack:** Python · Streamlit · Pandas · Plotly
 
-![Dashboard](demo.png)
+![Dashboard being filtered by store, year, gender and age](demo.gif)
 
-[Watch the demo video](Demo.mp4)
+[Full-quality video](Demo.mp4) · [Still image](demo.png)
 
 ## What it answers
 
